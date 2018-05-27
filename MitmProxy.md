@@ -7,6 +7,7 @@
 
 ## Pythonのインストール
 [Download Python | Python.org](https://www.python.org/downloads/)からPython 3.6をインストールしてください。  
+インストール時に、`Add Python 3.6 to PATH`にチェックを入れてください。
 
 ## mitmproxyのインストール
 [モバイルアプリ開発者のための mitmproxy 入門 - Qiita](https://qiita.com/hkurokawa/items/9034274cc1b9e1405c68)に沿ってインストールしてください。  
