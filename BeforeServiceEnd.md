@@ -49,7 +49,8 @@ ipaファイル(アプリのパッケージファイル)をPCに保存してお�
 **iTunesをダウングレードする前に、必ずiTunesライブラリをバックアップしてください。**
 
 Windowsの場合、ダウンロードしたipaファイルは  
-`C:\Users\(ユーザ名)\Music\iTunes\iTunes Media\Mobile Applications\C×B 1.16.00.ipa` に保存されます。
+`C:\Users\(ユーザ名)\Music\iTunes\iTunes Media\Mobile Applications\C×B 1.16.00.ipa` にあります。  
+これを別のフォルダにコピーしておいてください。
 
 加えて、PCと端末をUSB接続して、iTunesからipaをインストールできることを確認しておくと安心です。
 
