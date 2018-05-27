@@ -43,11 +43,15 @@ TODO
 ## [推奨] ipaファイルの保存
 サービスが終了すると、おそらくクロスビーツアプリがストアから削除されます。  
 そうなると再インストールや機種変更時の復旧ができなくなりますので、  
-ipaファイル(アプリのパッケージファイル)をPCにダウンロードしておいてください。
+ipaファイル(アプリのパッケージファイル)をPCに保存しておいてください。
 
-TODO
+[このサイト](https://www.softantenna.com/wp/tips/apple-configuratior-2-ipa-backup/#iTunes_1263)の、「iTunes 12.6.3を使用する」の手順を参考にしてください。  
+**iTunesをダウングレードする前に、必ずiTunesライブラリをバックアップしてください。**
 
-PCと端末をUSB接続して、ipaがインストールできることを確認しておくと安心です。
+Windowsの場合、ダウンロードしたipaファイルは  
+`C:\Users\(ユーザ名)\Music\iTunes\iTunes Media\Mobile Applications` に保存されます。
+
+加えて、PCと端末をUSB接続して、iTunesからipaをインストールできることを確認しておくと安心です。
 
 ## [推奨] 全データをPCにダウンロード
 
