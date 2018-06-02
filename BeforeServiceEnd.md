@@ -41,12 +41,13 @@
 ハイスコア・クリアレート・お気に入り楽曲設定などを保存します。  
 現時点で1回、サービス終了直前にもう1回行うのをお勧めします。
 
-[mitmproxy](MitmProxy)というPCのツールを使用して、通信内容を傍受する方法で行います。
+[mitmproxy](MitmProxy)というPCのアプリを使用して、通信内容を傍受する方法で行います。  
+mitmproxyのインストール・設定をした後、下記の手順を行ってください。
 
 - クロスビーツアプリを終了
 - コマンドプロンプトを開く
-- `cd C:\cxb\tools [Enter]`と入力
-- `mitmdump -s mitmproxy_encrypted_logger.py [Enter]`と入力
+- `cd C:\cxb\tools`と入力してEnterを押す
+- `mitmdump -s mitmproxy_encrypted_logger.py`と入力してEnterを押す
 - クロスビーツアプリを起動
 - メインメニューまで進める
 - C:\cxb\tools\encrypted_log フォルダが作られて、下記のファイルがあることを確認
