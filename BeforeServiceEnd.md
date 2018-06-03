@@ -50,7 +50,7 @@ mitmproxyのインストール・設定をした後、下記の手順を行っ�
 - `encrypted_logger.bat`をダブルクリック。黒いウィンドウが開くのでそのままにする
 - クロスビーツアプリを起動
 - メインメニューまで進める
-- `C:\cxb\tools`に`encrypted_log`というフォルダが作られて、下記のファイルが作られていることを確認
+- `C:\cxb-tools`に`encrypted_log`というフォルダが作られて、下記のファイルが作られていることを確認
   - (日時)-user_login-req.json
   - (日時)-user_login-res.json
 - クロスビーツアプリを終了
