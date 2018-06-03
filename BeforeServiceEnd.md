@@ -77,7 +77,7 @@ Windowsの場合、ダウンロードしたipaファイルは
 サービスが終了すると、未プレイの曲・スキンなどのデータがダウンロードできなくなります。  
 再インストールや機種変更時の復旧に必要になりますので、全データをPCにダウンロードしておきます。
 
-- [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.2.zip)をダウンロードして、`C:\cxb-tools`に展開 (既に行っていたらスキップ)
+- [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.2.zip)をダウンロードして、`C:\cxb-tools`に展開 (既に行っていたらOKです)
 - [Ruby](Ruby)をインストール
 - エクスプローラで`C:\cxb-tools`を開く
 - `download_all.rb`をダブルクリック
