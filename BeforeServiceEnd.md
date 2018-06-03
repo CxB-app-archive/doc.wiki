@@ -46,16 +46,15 @@ mitmproxyのインストール・設定をした後、下記の手順を行っ�
 
 - [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.1.zip)をダウンロードして、`C:\cxb-tools`に展開
 - クロスビーツアプリを終了
-- コマンドプロンプトを開く
-- `cd C:\cxb-tools`と入力してEnterを押す
-- `mitmdump -s mitmproxy_encrypted_logger.py`と入力してEnterを押す
+- エクスプローラで`C:\cxb-tools`を開く
+- `encrypted_logger.bat`をダブルクリック。黒いウィンドウが開くのでそのままにする
 - クロスビーツアプリを起動
 - メインメニューまで進める
-- C:\cxb\tools\encrypted_log フォルダが作られて、下記のファイルがあることを確認
+- `C:\cxb\tools`に`encrypted_log`というフォルダが作られて、下記のファイルが作られていることを確認
   - (日時)-user_login-req.json
   - (日時)-user_login-res.json
 - クロスビーツアプリを終了
-- コマンドプロンプトでCtrl+Cを押してmitmdumpを終了
+- 先ほど開いた黒いウィンドウを閉じる
 
 なお、通信内容は暗号化された状態で保存されます。暗号を解くツールは、サービス終了後に公開予定です。  
 現時点で暗号を解く方法を公開してしまうと、チートなどの問題があるためです。
