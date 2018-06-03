@@ -44,9 +44,10 @@
 [mitmproxy](MitmProxy)というPCのアプリを使用して、通信内容を傍受する方法で行います。  
 mitmproxyのインストール・設定をした後、下記の手順を行ってください。
 
+- [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.1.zip)をダウンロードして、`C:\cxb-tools`に展開
 - クロスビーツアプリを終了
 - コマンドプロンプトを開く
-- `cd C:\cxb\tools`と入力してEnterを押す
+- `cd C:\cxb-tools`と入力してEnterを押す
 - `mitmdump -s mitmproxy_encrypted_logger.py`と入力してEnterを押す
 - クロスビーツアプリを起動
 - メインメニューまで進める
