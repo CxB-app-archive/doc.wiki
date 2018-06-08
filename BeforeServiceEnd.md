@@ -88,6 +88,7 @@ Windowsの場合、ダウンロードしたipaファイルは
 `C:\Users\(ユーザ名)\Music\iTunes\iTunes Media\Mobile Applications\C×B 1.16.00.ipa` にあります。  
 これを別のフォルダにコピーしておいてください。
 
-加えて、PCと端末をUSB接続して、iTunesからipaをインストールできることを確認しておくと安心です。
+加えて、PCと端末をUSB接続して、ipaをインストールできることを確認しておくと安心です。
+インストールには[iFunbox](http://www.i-funbox.com/)などを使うと便利です。
 
 なお、ダウンロードしたipaファイルは個人用にのみご利用ください。
