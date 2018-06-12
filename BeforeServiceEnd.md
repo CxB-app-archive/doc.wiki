@@ -44,7 +44,7 @@
 [mitmproxy](MitmProxy)というPCのアプリを使用して、通信内容を傍受する方法で行います。  
 mitmproxyのインストール・設定をした後、下記の手順を行ってください。
 
-- [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.2.zip)をダウンロードして、`C:\cxb-tools`に展開
+- [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.3.zip)をダウンロードして、`C:\cxb-tools`に展開
 - クロスビーツアプリを終了
 - エクスプローラで`C:\cxb-tools`を開く
 - `encrypted_logger.bat`をダブルクリック。黒いウィンドウが開くのでそのままにする
@@ -63,7 +63,7 @@ mitmproxyのインストール・設定をした後、下記の手順を行っ�
 サービスが終了すると、楽曲・スキンなど一切のデータがダウンロードできなくなります。  
 再インストールや機種変更時の復旧に必要になりますので、全データをPCにダウンロードしておきます。
 
-- [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.2.zip)をダウンロードして、`C:\cxb-tools`に展開 (既に行っていたらOKです)
+- [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.3.zip)をダウンロードして、`C:\cxb-tools`に展開 (既に行っていたらOKです)
 - [Ruby](Ruby)をインストール
 - エクスプローラで`C:\cxb-tools`を開く
 - `download_all.rb`をダブルクリック
