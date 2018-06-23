@@ -16,6 +16,8 @@ PCとiPhone/iPadを同じWi-Fiルータに接続してください。4G/LTE回�
 [モバイルアプリ開発者のための mitmproxy 入門 - Qiita](https://qiita.com/hkurokawa/items/9034274cc1b9e1405c68)に沿ってインストールしてください。  
 pipはPythonに同梱されているので別途インストールは不要です。
 
+pipでのインストールがうまくいかない場合は、[公式サイトのインストーラ](https://snapshots.mitmproxy.org/4.0.3/mitmproxy-4.0.3-windows-installer.exe)でインストールしてみてください。
+
 上記の手順で、少し難しい部分を以下で解説します。
 
 ### 自分のマシンのIPアドレス
