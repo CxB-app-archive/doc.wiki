@@ -42,7 +42,7 @@
 現時点で1回、サービス終了直前にもう1回行うのをお勧めします。
 
 [mitmproxy](MitmProxy)というPCのアプリを使用して、通信内容を傍受する方法で行います。  
-mitmproxyのインストール・設定をした後、下記の手順を行ってください。
+mitmproxyのインストール・設定をした後、 **mitmproxyを終了してから、** 下記の手順を行ってください。
 
 - [保存ツール](https://github.com/CxB-app-archive/cxb-tools/archive/v0.3.zip)をダウンロードして、`C:\cxb-tools`に展開
 - クロスビーツアプリを終了
